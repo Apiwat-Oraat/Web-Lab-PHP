@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <form action="doprocess4.php" method="get">
+    <input list="location" name="city">
+    <datalist id="location">
+      <option value="เชียงใหม่"></option>
+      <option value="ลําปาง"></option>
+      <option value="แพร่"></option>
+      <option value="เชียงราย"></option>
+      <option value="กรุงเทพ"></option>
+    </datalist>
+
+
+<input list="location2" name="city2" id="city2" onchange="ValidityData()" required>
+    <datalist id="location2">
+      <option value="เชียงใหม่"></option>
+      <option value="ลําปาง"></option>
+      <option value="แพร่"></option>
+      <option value="เชียงราย"></option>
+      <option value="กรุงเทพ"></option>
+    </datalist>
+    <input type="submit">
+  </form>
+
+  <script>
+
+    function ValidityData(){
+      const input =  document.getElementById('city2');
+      const dataalistid = input.getAttribute('list');
+      const datalist = document.getElementById(dataalistid);
+      const allowValuese=[...datalist.options].map(option => option.value);
+
+      if(!allowValuese.includes(input.value)){
+        alert('กรุณเลือกเมืองให้ถูกต้อง');
+        input.value='';
+      }
+    }
+  </script>
+</body>
+</html>

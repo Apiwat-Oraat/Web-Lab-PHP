@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Wage Calculator</title>
+</head>
+<body>
+    <h1>คำนวณค่าจ้างพนักงาน</h1>
+
+    <form action="6706021410419_todo004c_exec.php" method="post">
+        <h2>พนักงานคนที่ 1</h2>
+        <label for="name_1">ชื่อพนักงาน:</label>
+        <input type="text" id="name_1" name="employee[0][name]" required>
+        <label for="hoursWorked_1">จำนวนชั่วโมงที่ทำงาน:</label>
+        <input type="number" id="hoursWorked_1" name="employee[0][hoursWorked]" required>
+        <br><br>
+
+        <h2>พนักงานคนที่ 2</h2>
+        <label for="name_2">ชื่อพนักงาน:</label>
+        <input type="text" id="name_2" name="employee[1][name]" required>
+        <label for="hoursWorked_2">จำนวนชั่วโมงที่ทำงาน:</label>
+        <input type="number" id="hoursWorked_2" name="employee[1][hoursWorked]" required>
+        <br><br>
+
+        <h2>พนักงานคนที่ 3</h2>
+        <label for="name_3">ชื่อพนักงาน:</label>
+        <input type="text" id="name_3" name="employee[2][name]" required>
+        <label for="hoursWorked_3">จำนวนชั่วโมงที่ทำงาน:</label>
+        <input type="number" id="hoursWorked_3" name="employee[2][hoursWorked]" required>
+        <br><br>
+
+        <button type="submit">คำนวณค่าจ้างทั้งหมด</button>
+    </form>
+</body>
+</html>
